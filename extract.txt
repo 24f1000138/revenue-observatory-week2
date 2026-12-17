@@ -1,0 +1,51 @@
+REVENUE OBSERVATORY – DATA EXTRACTION
+
+Assignment ID: ea5b63d6eb70452fae9d564b
+
+SOURCE:
+Interactive Daily Revenue chart.
+
+EXTRACTION PROCEDURE:
+
+1. Open the original interactive revenue chart.
+2. Locate the week selection dropdown.
+3. Select Week 1.
+4. Click each date from D01 through D06 individually.
+5. Record the exact USD value displayed below the chart.
+6. Select Week 2.
+7. Click each date from D07 through D12 individually.
+8. Record the exact USD value displayed.
+9. Do not estimate values using the chart bars or axis.
+10. Store all values as whole-dollar integers in report.json.
+
+EXTRACTED REVENUE VALUES:
+
+WEEK 1
+
+D01: 46042
+D02: 19735
+D03: 54148
+D04: 31073
+D05: 58905
+D06: 57819
+
+WEEK 2
+
+D07: 24409
+D08: 55250
+D09: 24975
+D10: 98241
+D11: 76838
+D12: 67699
+
+VALIDATION:
+
+- All 12 dates are present.
+- Week 1 contains D01–D06.
+- Week 2 contains D07–D12.
+- All values are whole-dollar integers.
+- Currency is USD.
+- No estimated chart values are used.
+
+OUTPUT FILE:
+report.json
